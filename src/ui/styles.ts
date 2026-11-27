@@ -1,7 +1,6 @@
-import { RGBA, SyntaxStyle } from "@opentui/core"
+import { createMemo, onCleanup, RGBA, SyntaxStyle } from "../host"
 import type { Context as TuiPluginApi } from "@opencode/plugin/tui/context"
 import type { ResolvedTheme as TuiThemeCurrent } from "@opencode/theme/tui"
-import { createMemo, onCleanup } from "solid-js"
 import type { VisibleDiffKind } from "../types"
 
 export function rowColor(theme: TuiThemeCurrent, kind: VisibleDiffKind) {

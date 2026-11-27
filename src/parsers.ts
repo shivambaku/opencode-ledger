@@ -1,4 +1,4 @@
-import { addDefaultParsers, getTreeSitterClient } from "@opentui/core"
+import { addDefaultParsers, getTreeSitterClient } from "./host"
 import type { FiletypeParserOptions } from "@opentui/core"
 
 const commonParsers: FiletypeParserOptions[] = [

@@ -1,5 +1,5 @@
 import type { FileStatus, LedgerBlock, LedgerFile } from "./types"
-import { pathToFiletype } from "@opentui/core"
+import { pathToFiletype } from "./host"
 
 export function blockReviewed(block: LedgerBlock) {
   return block.review?.hash === block.hash
