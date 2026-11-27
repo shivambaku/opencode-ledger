@@ -24,8 +24,9 @@ function tint(base: RGBA, overlay: RGBA, alpha: number) {
 }
 
 export function activeRowBackground(theme: TuiThemeCurrent, kind: VisibleDiffKind) {
-  if (kind === "add") return tint(theme.diff.background.added, theme.diff.highlight.added, 0.22)
-  if (kind === "delete") return tint(theme.diff.background.removed, theme.diff.highlight.removed, 0.22)
+  // Keep syntax readable on the active diff row; the gutter also marks focus.
+  if (kind === "add") return tint(theme.diff.background.added, theme.diff.highlight.added, 0.08)
+  if (kind === "delete") return tint(theme.diff.background.removed, theme.diff.highlight.removed, 0.08)
   return theme.background.raised.base
 }
 
